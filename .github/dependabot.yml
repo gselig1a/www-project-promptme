@@ -5,3 +5,9 @@ updates:
     schedule:
       interval: weekly
       time: '00:45'
+
+  - package-ecosystem: uv
+    directory: /
+    schedule:
+      interval: weekly
+      time: '00:45'
